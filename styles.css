@@ -1,0 +1,171 @@
+* {
+  font-family: Montserrat;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+header {
+  font-family: Montserrat;
+
+  padding-top: 20px;
+  padding-left: 30px;
+
+}
+
+.nav-links {
+  display: flex;
+  /* Ativa o modo Flexbox */
+  color: #989D9C;
+  gap: 25px;
+
+  font-weight: 600;
+  font-size: 24px;
+
+  line-height: 100%;
+  cursor: pointer;
+
+}
+
+.entre-aqui {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 24px;
+  padding: 5px 5px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  background-color: blue;
+  color: white;
+  border-radius: 20px;
+  border: none;
+}
+
+.container-pai {
+  display: flex;
+  justify-content: center;
+  /* center, flex-start, flex-end, space-between, space-around */
+
+
+}
+
+
+
+.texto {
+  margin-top: auto;
+
+}
+
+.container-conteúdo {
+
+  display: inline-block;
+  /* Alinha os filhos em linha */
+  height: 50%;
+
+}
+
+
+
+h1 {
+  font-family: Montserrat;
+  font-weight: 800;
+  font-size: 100px;
+  color: #515151;
+  width: 513;
+  height: 122;
+  opacity: 1;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+h2 {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 58px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #515151;
+  width: 448;
+  height: 71;
+  opacity: 1;
+}
+
+p {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #848484;
+  width: 50%;
+  height: 50%;
+  opacity: 1;
+
+}
+
+.explore-aqui {
+  width: 239px;
+  height: 64px;
+  font-family: Montserrat;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: black;
+  background-color: #ADFF00;
+  border: none;
+  opacity: 1;
+  border-radius: 20.5px;
+
+
+}
+
+
+@media (max-width: 768px) {
+    /* 1. Alinha todo o conteúdo verticalmente (Imagem em cima, textos e botão abaixo) */
+    .container-pai {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    /* 2. Oculta o parágrafo (P) e links do menu caso estejam no conteúdo principal */
+    p, .nav-links, header {
+        display: none !important;
+    }
+
+    /* 3. Remove larguras e alturas fixas que quebram a tela do celular */
+    h1, h2 {
+        width: 100%;
+        height: auto;
+    }
+
+    /* 4. Ajusta as fontes para tamanhos adequados a telas pequenas */
+    h1 {
+        font-size: 42px;
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    /* 5. Garante que a imagem se ajuste à largura da tela do celular */
+    .container-pai img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        order: -1; /* Força a imagem a ficar sempre no topo */
+        margin-bottom: 20px;
+    }
+
+    /* 6. Ajusta o botão para destacar no mobile */
+    .explore-aqui {
+        margin-top: 15px;
+        order: 2; /* Força o botão a ir para baixo de tudo */
+    }
+}
+
+
